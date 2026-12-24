@@ -8,14 +8,13 @@ every move, watch a simulated robot drive it, and export the Java file for NextF
 
 ## Open it
 
-There is nothing to install. Download this repository and open `index.html` in a browser (tried in the engines of Chrome
-and Safari).
+**https://jackz1919810.github.io/FTC-Swerve-Visualizer/**
 
-Autos are saved in that browser only. **File > Save file** makes a file to back up or share. To open one, drop it on the
-page.
+There is nothing to install. To use it without internet, for example at a competition, download this repository and open
+`index.html` in a browser. It was tried in the engines of Chrome and Safari.
 
-To give your team a link instead, turn on GitHub Pages: Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
-On a free GitHub plan the repository has to be public for this.
+Autos are saved in your own browser only. **File > Save file** makes a file to back up or share. To open one, drop it on
+the page.
 
 ## Plan an auto
 
@@ -83,7 +82,8 @@ to match it to your robot. Always test on the field.
 
 ## Change this project
 
-Plain HTML, CSS and JavaScript, without a build step or dependencies.
+Plain HTML, CSS and JavaScript, without a build step or dependencies. Everything pushed to `main` is on the website a
+minute later.
 
 | Folder | What is in it |
 |---|---|
