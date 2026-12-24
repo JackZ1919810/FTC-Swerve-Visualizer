@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swerve Visualizer</title>
+  <meta name="description" content="Plan and simulate FTC swerve autos with Pure Pursuit and PID to Position, then export them for NextFTC.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar" class="panel"></header>
+  <nav id="timeline" class="panel" aria-label="Steps of the auto"></nav>
+  <main id="field"></main>
+  <section id="playback" class="panel" aria-label="Playback"></section>
+  <aside id="inspector" class="panel" aria-label="Details"></aside>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="no-script">This page needs JavaScript.</p></noscript>
+
+  <!-- No build step: plain scripts in this order, so the page also works when opened from a folder. -->
+  <script src="js/core/util.js"></script>
+  <script src="js/core/geometry.js"></script>
+  <script src="js/core/expression.js"></script>
+  <script src="js/core/robot-code.js"></script>
+  <script src="js/core/nextftc.js"></script>
+  <script src="js/fields/registry.js"></script>
+  <script src="js/fields/biobuzz-2026.js"></script>
+  <script src="js/fields/blank.js"></script>
+  <script src="js/core/project.js"></script>
+  <script src="js/core/simulator.js"></script>
+  <script src="js/core/checks.js"></script>
+  <script src="js/core/example.js"></script>
+  <script src="js/core/java-export.js"></script>
+  <script src="js/core/java-import.js"></script>
+  <script src="js/core/zip.js"></script>
+  <script src="js/kit-data.js"></script>
+  <script src="js/core/kit.js"></script>
+  <script src="js/ui/vdom.js"></script>
+  <script src="js/ui/widgets.js"></script>
+  <script src="js/ui/store.js"></script>
+  <script src="js/ui/menu.js"></script>
+  <script src="js/ui/playback.js"></script>
+  <script src="js/ui/field-view.js"></script>
+  <script src="js/ui/timeline.js"></script>
+  <script src="js/ui/inspector.js"></script>
+  <script src="js/ui/dialogs.js"></script>
+  <script src="js/ui/export-dialog.js"></script>
+  <script src="js/ui/app.js"></script>
+</body>
+</html>
