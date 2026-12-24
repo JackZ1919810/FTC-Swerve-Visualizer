@@ -108,7 +108,9 @@ The second one drives the exported autos with the classes of your own project, w
 runs on macOS as it is, elsewhere it needs Node.js (not tried yet). The Java part also needs a JDK (tried with 21) and a
 robot project with NextFTC that was built on this computer before. What is missing is skipped.
 
-## Credits
+## License and credits
+
+[BSD 3-Clause Clear](LICENSE): you may use, change and share this project as long as you keep the license text with it.
 
 The robot code started from [FTC-Legacy-Swerve](https://github.com/Petelax/FTC-Legacy-Swerve), and its kinematics are
 based on [WPILib](https://github.com/wpilibsuite/allwpilib): [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

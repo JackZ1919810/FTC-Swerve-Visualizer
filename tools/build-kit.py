@@ -22,6 +22,7 @@ def build():
     for part, folder in PARTS.items():
         base = SOURCE / folder
         kit[part] = {str(f.relative_to(base)): f.read_text('utf-8') for f in sorted(base.rglob('*.java'))}
+    kit['license'] = (ROOT / 'LICENSE').read_text('utf-8')
     kit['notices'] = (ROOT / 'THIRD-PARTY-NOTICES.md').read_text('utf-8')
     data = json.dumps(kit, indent=1, ensure_ascii=False)
     return ('/* Generated from robot-code/ by tools/build-kit.py. Change the files there, not here. */\n'

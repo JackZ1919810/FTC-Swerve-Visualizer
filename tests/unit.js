@@ -303,6 +303,8 @@ if (typeof load !== 'undefined' || typeof require !== 'undefined') {
     const files = SV.kit.files(p);
     check(files.some((f) => f.path === 'TeamCode/src/main/java/org/team/Bee.java' && /public class Bee implements NextRobot/.test(f.text)), 'Bee.java');
     check(files.every((f) => !f.text.includes('org.firstinspires.ftc.teamcode')), 'package names');
+    const legal = files.filter((f) => /Redistributions of source code must retain/.test(f.text)).map((f) => f.path);
+    equal(legal, ['LICENSE.txt', 'THIRD-PARTY-NOTICES.md']);
     const { text } = files.find((f) => f.path.endsWith('DrivetrainConstants.java'));
     const { robot, missing } = SV.javaImport.readConstants(text, P.defaultRobot());
     equal(missing, []);

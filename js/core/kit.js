@@ -77,6 +77,8 @@ ${DEPENDENCIES[project.code.library].map((d) => `    implementation '${d}'`).joi
      odometry           otos (SparkFun OTOS)
 4. Search for TODO in DrivetrainConstants.java and measure the encoder offsets and the OTOS position.
 5. Try it on blocks first, then slowly on the field.
+
+You may use and change this code. Keep LICENSE.txt and THIRD-PARTY-NOTICES.md with it when you pass it on.
 ${v2 ? '\nNextFTC 2 is still a beta. It cannot be in the same project as NextFTC 1.x.\n' : ''}`;
   }
 
@@ -94,7 +96,12 @@ ${v2 ? '\nNextFTC 2 is still a beta. It cannot be in the same project as NextFTC
       const text = path === 'constants/DrivetrainConstants.java' ? withRobot(java[path], project.robot) : java[path];
       return { path: `${folder}/${path}`, text: text.split(PACKAGE).join(codePackage) };
     });
-    return [{ path: 'README.txt', text: readme(project) }, { path: 'THIRD-PARTY-NOTICES.md', text: SV.kitData.notices }, ...out];
+    return [
+      { path: 'README.txt', text: readme(project) },
+      { path: 'LICENSE.txt', text: SV.kitData.license },
+      { path: 'THIRD-PARTY-NOTICES.md', text: SV.kitData.notices },
+      ...out,
+    ];
   }
 
   SV.kit = { files, withRobot };
